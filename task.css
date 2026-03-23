@@ -1,0 +1,162 @@
+[data-cy="discounted-main-price-tile"] {
+  line-height: normal;
+}
+
+.phone-checkout-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.phone-upsell-container {
+  border: 1px solid #cccccc;
+  border-radius: 14px;
+  padding: 16px;
+  gap: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.phone-upsell-title {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.phone-upsell-title img {
+  width: 16px;
+  height: 16px;
+}
+.phone-upsell-title span {
+  font-family: VMCircularShoutPTT, Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 20px;
+  color: #333333;
+}
+
+.phone-upsell-description {
+  font-family: VMCircularChatTT, Arial, Helvetica, "sans-serif";
+  font-size: 14px;
+  font-weight: 450;
+  line-height: 20px;
+  color: #333333;
+}
+
+.phone-upsell-cta {
+  border: 2px solid #ed0000;
+  padding: 8px 24px;
+  border-radius: 32px;
+  background-color: #fff;
+  color: #ed0000;
+  font-family: VMCircularShoutPTT, Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 24px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  cursor: pointer;
+}
+
+.phone-upsell-cta.phone-added {
+  background-color: #ed0000;
+  color: #fff;
+  gap: 8px;
+}
+
+.phone-accordion {
+  width: 100%;
+  padding: 16px;
+  background-color: #f8f8f8;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+}
+
+.phone-accordion button.acc-title {
+  cursor: pointer;
+  position: relative;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-width: 0 !important;
+  background: none !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  width: 100% !important;
+  display: block;
+  font-family: VMCircularShoutPTT, Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  text-align: center;
+  text-transform: none;
+}
+
+.phone-accordion button.acc-title .acc-title__content {
+  width: 100%;
+  font-weight: 600;
+  font-size: 1.125rem;
+  gap: 16px;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: left;
+  padding-right: 24px;
+  display: flex;
+}
+
+.phone-accordion button.acc-title .acc-title__content img {
+  width: 24px;
+  height: 24px;
+  max-width: 100%;
+  display: block;
+}
+
+.phone-accordion button.acc-title .acc-title__content span.text {
+}
+
+.phone-accordion button.acc-title .acc-title__content span.icon {
+  position: absolute;
+  right: 0;
+  top: 0;
+  transition: transform 0.25s;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 18px;
+  height: 18px;
+  margin: 2px;
+}
+
+.phone-accordion button.acc-title .acc-title__content span.icon.toggle-up-down {
+  transform: rotate(180deg);
+}
+
+.phone-accordion .acc-content {
+  height: 0;
+  overflow-y: hidden;
+  overflow-y: clip;
+  transition: all 0.25s;
+}
+
+.phone-accordion .acc-content.open {
+  height: calc-size(max-content, size);
+}
+
+.phone-accordion .acc-content .acc-content__description {
+  margin-top: 8px;
+}
+
+.phone-accordion .acc-content ul {
+  margin: 0;
+  padding: 0;
+}
+
+.phone-accordion .acc-content li {
+  list-style-position: outside;
+  list-style-image: url(/vm-upper-funnel/assets/icons/check.svg);
+  background-color: inherit;
+  margin: 0 0 0 20px;
+  padding: 5px 0 5px 5px;
+}
